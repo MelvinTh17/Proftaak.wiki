@@ -7,15 +7,15 @@ Dit script beheert automatisch je Azure Container Instances op basis van netwerk
 
 - [Doel](#doel)
 - [Architectuur](#architectuur)
-- [Vereisten](#-vereisten)
-- [Configuratie](#-configuratie)
-- [Gebruik](#-gebruik)
-- [Code-uitleg per onderdeel](#-code-uitleg-per-onderdeel)
-- [Data logging](#-data-logging)
-- [Notificatiesysteem](#-notificatiesysteem)
-- [Logging](#-logging)
-- [Debug- en monitormodi](#-debug--en-monitormodi)
-- [Toekomstige uitbreidingen](#-toekomstige-uitbreidingen)
+- [Vereisten](#vereisten)
+- [Configuratie](#configuratie)
+- [Gebruik](#gebruik)
+- [Code-uitleg per onderdeel](#code-uitleg-per-onderdeel)
+- [Data logging](#data-logging)
+- [Notificatiesysteem](#notificatiesysteem)
+- [Logging](#logging)
+- [Debug- en monitormodi](#debug--en-monitormodi)
+- [Toekomstige uitbreidingen](#toekomstige-uitbreidingen)
 
 ## Doel
 

@@ -6,7 +6,7 @@ Dit script beheert automatisch je Azure Container Instances op basis van netwerk
 ## Inhoud
 
 - [Doel](#-doel)
-- [Architectuur](#️-architectuur)
+- [Architectuur](#-architectuur)
 - [Vereisten](#-vereisten)
 - [Configuratie](#-configuratie)
 - [Gebruik](#-gebruik)

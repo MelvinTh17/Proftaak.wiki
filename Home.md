@@ -8,10 +8,10 @@ Deze wiki biedt diepgaande uitleg over de gebruikte scripts, hun architectuur, c
 
 ## Inhoud
 
-- [Autoscaler Script](./autoscaler.md)  
+- [Autoscaler Script](wiki/Autoscaler)  
   Legt uit hoe Azure Container Instances automatisch worden opgeschaald of afgebouwd op basis van netwerkactiviteit. Inclusief GitHub-integratie, Elasticsearch logging en notificaties via Pushover.
 
-- [Ticketcreator Script](./ticketcreator.md)  
+- [Ticketcreator Script](wiki/Ticketcreator)  
   Genereert automatisch incidenttickets wanneer CPU- of RAM-gebruik drempels overschrijdt. Geïntegreerd met Prometheus, Zammad en Pushover.
 
 ---

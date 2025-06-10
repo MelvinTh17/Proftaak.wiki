@@ -182,3 +182,10 @@ Logt alles naar `container_actions.log`:
 - Ondersteuning voor CPU/Memory thresholds
 - Logging naar Elastic Common Schema (ECS)
 - Grafana dashboards per container
+
+## Demo
+
+### Automatisch een container uitrollen
+![DeployContainer.gif](https://github.com/MelvinTh17/Proftaak/blob/main/autoscaler/demo/DeployContainer.gif)
+### Automatisch een container destroyen
+![DestroyContainer.gif](https://github.com/MelvinTh17/Proftaak/blob/main/autoscaler/demo/DestroyContainer.gif)

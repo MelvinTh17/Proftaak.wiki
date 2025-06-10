@@ -189,3 +189,6 @@ Logt alles naar `container_actions.log`:
 ![DeployContainer.gif](https://github.com/MelvinTh17/Proftaak/blob/main/autoscaler/demo/DeployContainer.gif)
 ### Automatisch een container destroyen
 ![DestroyContainer.gif](https://github.com/MelvinTh17/Proftaak/blob/main/autoscaler/demo/DestroyContainer.gif)
+
+### Container overzicht
+![ContainerStats.png](https://github.com/MelvinTh17/Proftaak/blob/main/autoscaler/demo/ContainerStats.png)
